@@ -1,0 +1,28 @@
+2026-06-28 11:00:47,811 p=20860 u=dev n=ansible | [DEPRECATION WARNING]: PARAMIKO_LOOK_FOR_KEYS option, This option was moved to the plugin itself, use Use the option from the plugin itself. instead. This feature will be 
+removed from ansible-core in version 2.20. Deprecation warnings can be disabled by setting deprecation_warnings=False in ansible.cfg.
+2026-06-28 11:00:48,349 p=20860 u=dev n=ansible | PLAY [Ansible Ad-Hoc] ********************************************************************************************************************************************************
+2026-06-28 11:00:48,376 p=20860 u=dev n=ansible | Sunday 28 June 2026  11:00:48 +0530 (0:00:00.224)       0:00:00.224 *********** 
+2026-06-28 11:00:49,423 p=20860 u=dev n=ansible | network_os is set to cisco.ios.ios
+2026-06-28 11:00:49,425 p=20860 u=dev n=ansible | [WARNING]: ansible-pylibssh not installed, falling back to paramiko
+
+2026-06-28 11:00:49,426 p=20860 u=dev n=ansible | network_os is set to cisco.ios.ios
+2026-06-28 11:00:49,433 p=20860 u=dev n=ansible | network_os is set to cisco.ios.ios
+2026-06-28 11:00:49,435 p=20860 u=dev n=ansible | network_os is set to cisco.ios.ios
+2026-06-28 11:00:49,775 p=20860 u=dev n=ansible | TASK [ping] ******************************************************************************************************************************************************************
+2026-06-28 11:00:49,776 p=20860 u=dev n=ansible | ok: [R2]
+2026-06-28 11:00:49,821 p=20860 u=dev n=ansible | ok: [R3]
+2026-06-28 11:00:49,827 p=20860 u=dev n=ansible | ok: [R1]
+2026-06-28 11:00:49,841 p=20860 u=dev n=ansible | ok: [R4]
+2026-06-28 11:00:49,845 p=20860 u=dev n=ansible | PLAY RECAP *******************************************************************************************************************************************************************
+2026-06-28 11:00:49,846 p=20860 u=dev n=ansible | R1                         : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-28 11:00:49,846 p=20860 u=dev n=ansible | R2                         : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-28 11:00:49,846 p=20860 u=dev n=ansible | R3                         : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-28 11:00:49,846 p=20860 u=dev n=ansible | R4                         : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-28 11:00:49,846 p=20860 u=dev n=ansible | Sunday 28 June 2026  11:00:49 +0530 (0:00:01.469)       0:00:01.693 *********** 
+2026-06-28 11:00:49,846 p=20860 u=dev n=ansible | =============================================================================== 
+2026-06-28 11:00:49,846 p=20860 u=dev n=ansible | ping ------------------------------------------------------------------------------------------------------------------------------------------------------------------ 1.47s
+2026-06-28 11:00:49,846 p=20860 u=dev n=ansible | Playbook run took 0 days, 0 hours, 0 minutes, 1 seconds
+2026-06-28 11:00:49,945 p=20883 u=dev n=ansible | shutdown complete
+2026-06-28 11:00:49,945 p=20880 u=dev n=ansible | shutdown complete
+2026-06-28 11:00:49,946 p=20879 u=dev n=ansible | shutdown complete
+2026-06-28 11:00:49,946 p=20886 u=dev n=ansible | shutdown complete

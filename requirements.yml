@@ -1,0 +1,21 @@
+---
+collections:
+  - name: cisco.ios
+  - name: cisco.nxos
+  - name: cisco.iosxr
+
+  - name: arista.eos
+
+  - name: junipernetworks.junos
+
+  - name: paloaltonetworks.panos
+
+  - name: fortinet.fortios
+
+  - name: vyos.vyos
+
+  - name: community.network
+
+  - name: ansible.netcommon
+
+  - name: ansible.utils
