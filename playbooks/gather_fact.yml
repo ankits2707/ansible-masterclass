@@ -1,0 +1,23 @@
+---
+- name: Gather IOS Facts
+  hosts: R1
+  gather_facts: false
+
+  tasks:
+    - name: Gather facts
+      cisco.ios.ios_facts:
+        gather_subset: all
+        gather_network_resources: interfaces
+
+    - name: Display all facts
+      ansible.builtin.debug:
+        var: ansible_facts
+
+    - name: Print the variables from gathered facts
+      ansible.builtin.debug:
+        msg:
+          - "Hostname: {{ ansible_facts.net_hostname }}"
+          - "Model: {{ ansible_facts.net_image }}"
+          - "Interfaces: {{ ansible_facts.net_interfaces }}"
+          - "Ethernet0/2 IP:
+            {{ ansible_facts.net_interfaces['Ethernet0/2'].ipv4[0].address }}"

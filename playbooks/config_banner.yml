@@ -1,0 +1,15 @@
+---
+- name: Configure Banner
+  hosts: routers
+  gather_facts: no
+  tasks:
+    - name: Configure Banner on Router
+      cisco.ios.ios_banner:
+        banner: login
+        text: "Authorized Access Only! Disconnect IMMEDIATELY if you are not an authorized user!"
+        state: present
+      register: banner_result
+
+    - name: Display Banner Configuration Result
+      debug:
+        var: banner_result
